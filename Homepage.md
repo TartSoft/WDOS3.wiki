@@ -4,5 +4,5 @@
 
 
 
-# This is the Wiki of WinDOS 3
+# WinDOS3 Wiki
 
